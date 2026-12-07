@@ -19,6 +19,8 @@ The local cache reproduced these figures on December 7, 2026. The six non-overla
 | Momentum | 5/6 | 10.6% | 1.03 | -10.6% |
 | Momentum + efficiency (30/70) | 6/6 | 13.5% | 1.32 | -8.8% |
 
+![Window-by-window ETF returns for equal weight, momentum, and the 30/70 composite](docs/images/historical-windows.png)
+
 With weights fixed at 30/70, the 15-, 20-, and 25-session lookbacks returned 12.3%, 13.5%, and 13.2% per window on average. These same windows informed the model comparison, so the results are exploratory. In a separate exploratory run on a broader liquidity-screened pool, the momentum rule's mean return was close to that pool's equal-weight benchmark. The pools had different data coverage, which limits direct comparison.
 
 A next test would define the eligible ETFs using only information available at each date, use the same dates and assumptions for both pools, and reserve a later period for final evaluation. Modeled execution uses fixed trading costs and omits market impact. The repository runs historical simulations locally.
